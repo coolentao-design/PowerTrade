@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PowerTrade | SDG 7 Affordable and Clean Energy System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ICONS (reused with <use>) -->
+  <svg class="sprite" width="0" height="0" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 12l9-9 9 9M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+    <symbol id="i-screen" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></symbol>
+    <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 4 13c0-5 5-9 16-10-1 11-5 17-9 17zM4 21c2-5 5-8 9-10"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-panel" viewBox="0 0 24 24"><path d="M4 5h16l-2 12H6zM9 5l-1 12M15 5l1 12M5 11h14M10 21h4M12 17v4"/></symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24"><path d="M2 8h16v8H2zM20 11v2M10 10l-2 3h3l-1 3"/></symbol>
+    <symbol id="i-ledger" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M21 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 40 24"><path d="M3 12h32M27 5l8 7-8 7"/></symbol>
+  </svg>
+
+  <!-- NAVIGATIONAL HEADER -->
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <svg class="icon brand-icon"><use href="#i-sun"/></svg>
+        PowerTrade
+      </div>
+      <button class="quote-btn" id="quoteBtn" type="button" aria-label="Show next quote">
+        <span class="q" id="quoteText"></span><span class="by" id="quoteBy"></span>
+      </button>
+      <button class="logo-btn" type="button" data-view="home" aria-label="Go to Home">
+        <svg class="icon logo-icon"><use href="#i-sun"/></svg>
+      </button>
+      <nav>
+        <button type="button" data-view="home" class="active"><svg class="icon"><use href="#i-home"/></svg>Home</button>
+        <button type="button" data-view="overview"><svg class="icon"><use href="#i-globe"/></svg>SDG Overview</button>
+        <button type="button" data-view="ucd"><svg class="icon"><use href="#i-screen"/></svg>UCD &amp; Systems</button>
+        <button type="button" data-view="ethics"><svg class="icon"><use href="#i-shield"/></svg>Ethics &amp; Future</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="view hero active">
+      <img src="hero.jpg" alt="">
+      <div class="shade"></div>
+      <div class="wrap">
+        <div class="eyebrow">SDG 7 | Peer-to-peer rooftop solar trading</div>
+        <h1>Sell your extra solar power to your neighbors.</h1>
+        <p>PowerTrade lets homes with extra rooftop solar power sell it directly to nearby households. Earn from your panels while your neighbors get cleaner power.</p>
+        <button class="btn" type="button" data-view="overview">View the system overview</button>
+      </div>
+    </section>
+
+    <!-- SECTION 1: SYSTEM OVERVIEW & SDG ALIGNMENT -->
+    <section id="overview" class="view page">
+      <div class="wrap">
+        <div><h2>System Overview &amp; Sustainable Development Alignment</h2>
+        <p class="lead">How PowerTrade works and which global goal it supports.</p></div>
+
+        <article>
+          <h3>System Background &amp; Purpose</h3>
+          <p>PowerTrade is a web-based platform concept that lets households with extra rooftop solar power sell it directly to neighboring residents. A local energy ledger records each trade, which makes energy sharing clear and transparent. The flow below shows how one trade moves from a rooftop to a neighbor.</p>
+        </article>
+
+        <div class="flow">
+          <div class="node"><div class="badge"><svg class="icon"><use href="#i-panel"/></svg></div><b>Rooftop panels</b><span>Turn sunlight into power</span></div>
+          <svg class="arrow"><use href="#i-arrow"/></svg>
+          <div class="node"><div class="badge"><svg class="icon"><use href="#i-home"/></svg></div><b>Your home</b><span>Uses what it needs first</span></div>
+          <svg class="arrow"><use href="#i-arrow"/></svg>
+          <div class="node"><div class="badge"><svg class="icon"><use href="#i-battery"/></svg></div><b>Extra power</b><span>The surplus is offered for sale</span></div>
+          <svg class="arrow"><use href="#i-arrow"/></svg>
+          <div class="node"><div class="badge"><svg class="icon"><use href="#i-ledger"/></svg></div><b>Local ledger</b><span>Records who traded and the price</span></div>
+          <svg class="arrow"><use href="#i-arrow"/></svg>
+          <div class="node"><div class="badge"><svg class="icon"><use href="#i-users"/></svg></div><b>Neighbor</b><span>Buys and uses your clean power</span></div>
+        </div>
+        <div class="note">Power that isn't sold can charge a battery or go back to the main grid, so nothing goes to waste.</div>
+
+        <article>
+          <h3>Target Audience &amp; Core Tasks</h3>
+          <p>The primary users are residential solar owners and neighborhood energy cooperatives. Core tasks include entering the extra power a home makes, setting a price per kWh, choosing how many neighbors buy, and reviewing the trade ledger.</p>
+        </article>
+
+        <article>
+          <h3>SDG 7 Alignment Analysis</h3>
+          <p>PowerTrade supports SDG 7 (Affordable and Clean Energy) by helping solar power reach households that do not have panels. Selling extra power gives owners a reason to use their panels fully, and buyers get clean energy from a nearby source.</p>
+          <div class="sdg-row">
+            <img src="sdg7.jpg" alt="Sustainable Development Goal 7: Affordable and Clean Energy">
+            <div>
+              <p>Goal 7 of the United Nations Sustainable Development Goals aims to ensure access to affordable, reliable, sustainable and modern energy for all.</p>
+              <a class="btn dark" href="https://globalgoals.org/goals/7-affordable-and-clean-energy/" target="_blank" rel="noopener noreferrer">Visit the Global Goals page</a>
+            </div>
+          </div>
+        </article>
+
+        <h3 class="sub">How PowerTrade supports SDG 7</h3>
+        <div class="grid benefits">
+          <div class="benefit"><div class="badge"><svg class="icon"><use href="#i-dollar"/></svg></div><div><h3>Earn from extra power</h3><p>Panels often make more than a home uses at midday. Selling the extra turns it into income.</p></div></div>
+          <div class="benefit"><div class="badge"><svg class="icon"><use href="#i-leaf"/></svg></div><div><h3>Cleaner power nearby</h3><p>Neighbors use local solar power instead of power made by burning fuel.</p></div></div>
+          <div class="benefit"><div class="badge"><svg class="icon"><use href="#i-bolt"/></svg></div><div><h3>Fair prices for buyers</h3><p>Households without panels can buy clean energy from a neighbor at a price both sides agree on.</p></div></div>
+          <div class="benefit"><div class="badge"><svg class="icon"><use href="#i-shield"/></svg></div><div><h3>A shared record</h3><p>A simple local ledger tracks every trade, so everyone can see who sold and bought what.</p></div></div>
+        </div>
+
+        <blockquote class="banner"><q>No one can ever embargo the sun or interrupt its delivery to us.</q><cite>— Jimmy Carter, 1979</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- SECTION 2: UCD & COMPUTING ANALYSIS -->
+    <section id="ucd" class="view page">
+      <div class="wrap">
+        <div><h2>User-Centered Design &amp; Computing Analysis</h2>
+        <p class="lead">How the system turns data into decisions, and how it is built.</p></div>
+
+        <article>
+          <h3>Data, Information, and Knowledge Mapping</h3>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Data (Raw Input)</th><th>Information (Processed Data)</th><th>Knowledge (Actionable Insight)</th></tr></thead>
+              <tbody><tr>
+                <td>Extra kWh each household makes per day</td>
+                <td>Daily extra power and trades per neighborhood, with the average price per kWh</td>
+                <td>Which neighborhoods have extra solar power and where buyers need more supply</td>
+              </tr></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article>
+          <h3>Algorithmic Logic (Pseudocode Implementation)</h3>
+          <p>The algorithm below calculates what a seller earns and how much power each neighbor receives.</p>
+          <div class="code"><pre><code>BEGIN CalculateTrade
+    INPUT surplus_kWh, price_per_kWh, neighbors
+
+    IF neighbors &lt; 1 OR surplus_kWh &lt; 1 THEN
+        RETURN "Error: enter valid values"
+    ENDIF
+
+    SET kWh_per_neighbor = surplus_kWh / neighbors
+    SET payment_per_neighbor = kWh_per_neighbor * price_per_kWh
+    SET daily_earnings = surplus_kWh * price_per_kWh
+    SET monthly_earnings = daily_earnings * 30
+
+    RETURN kWh_per_neighbor, payment_per_neighbor, monthly_earnings
+END CalculateTrade</code></pre></div>
+        </article>
+
+        <h3 class="sub">Try the algorithm: PowerTrade simulator</h3>
+        <p>Set how much extra power you make, your price, and how many neighbors buy. These are example numbers.</p>
+        <div class="grid sim">
+          <div class="panel">
+            <div class="field"><div class="label">Extra power you sell each day</div>
+              <div class="stepper"><button class="round" id="extraDown" type="button" aria-label="Decrease extra power">-</button><div class="value" id="extra"></div><button class="round" id="extraUp" type="button" aria-label="Increase extra power">+</button><span>kWh</span></div></div>
+            <div class="field"><div class="label">Your price per kWh</div>
+              <div class="stepper"><button class="round" id="priceDown" type="button" aria-label="Decrease price">-</button><div class="value" id="price"></div><button class="round" id="priceUp" type="button" aria-label="Increase price">+</button></div></div>
+            <div class="field"><div class="label">Neighbors buying</div>
+              <div class="pills"><button class="pill" type="button" data-n="1">1</button><button class="pill" type="button" data-n="2">2</button><button class="pill" type="button" data-n="3">3</button><button class="pill" type="button" data-n="4">4</button></div></div>
+            <button class="reset" id="reset" type="button">Reset</button>
+          </div>
+          <div class="right">
+            <div class="result"><div>You could earn about</div><div class="big" id="monthly"></div><div>per month</div><div>Each neighbor gets about <span id="each"></span> kWh a day.</div></div>
+            <div class="ledger"><h3>Local energy ledger (one day)</h3><div id="l1"></div><div id="l2"></div><div id="l3"></div><div id="l4"></div></div>
+          </div>
+        </div>
+
+        <article>
+          <h3>Computer Hardware &amp; Software Stack Specifications</h3>
+          <ul class="list">
+            <li><strong>Client Hardware:</strong> Desktop PCs, laptops and mobile devices (input: touchscreens, keyboards; output: display screen)</li>
+            <li><strong>Server Hardware:</strong> Multi-core cloud web server, solid-state storage (SSD), network interface cards (NIC)</li>
+            <li><strong>System Software:</strong> Linux (Ubuntu Server) and the Nginx web server</li>
+            <li><strong>Application &amp; Database Software:</strong> HTML5, CSS3, JavaScript and a MySQL database for the trade ledger</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Usability &amp; Accessibility Analysis (WCAG 2.1)</h3>
+          <p><strong>Learnability:</strong> One screen shows at a time, switched by clear menu buttons, and each idea has an icon next to it.</p>
+          <p><strong>Error Handling:</strong> The simulator keeps every value in a valid range (1 to 50 kWh, price 1 to 100, 1 to 4 neighbors), so invalid entries cannot be submitted.</p>
+          <p><strong>Accessibility:</strong> High-contrast navy and yellow colors, large tap targets, and real buttons for every control so the site works with a keyboard.</p>
+        </article>
+
+        <blockquote class="banner"><q>The only fire extinguisher we have at our disposal is renewable energy.</q><cite>— Hermann Scheer</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ETHICS, FUTURE TECH & RECOMMENDATIONS -->
+    <section id="ethics" class="view page">
+      <div class="wrap">
+        <div><h2>Ethics, Future Technology &amp; Recommendations</h2>
+        <p class="lead">Using the system responsibly and where it could go next.</p></div>
+
+        <article>
+          <h3>IT Ethics, Security &amp; Data Privacy</h3>
+          <p>PowerTrade is designed to follow Republic Act No. 10173 (Data Privacy Act of 2012). Trade records would be sent over HTTPS, and neighbors would see only the amount and price of a trade, not personal details such as an address.</p>
+        </article>
+
+        <article>
+          <h3>Future Computing: AI &amp; Predictive Data Analytics</h3>
+          <p>Future versions could use AI to suggest the best time and price to sell, based on a household’s own history. Predictive models could also forecast how much extra solar power a neighborhood will have on sunny and cloudy days.</p>
+        </article>
+
+        <article>
+          <h3>Prioritized System Recommendations</h3>
+          <ol class="list">
+            <li><strong>High Priority:</strong> Connect smart electricity meters so extra power is measured automatically instead of typed in.</li>
+            <li><strong>Medium Priority:</strong> Add an offline progressive web app (PWA) mode so the site still works where the connection is weak.</li>
+            <li><strong>Low Priority:</strong> Add a dark mode toggle to reduce screen power use and help readability.</li>
+          </ol>
+        </article>
+
+        <blockquote class="banner"><q>The use of alternative energy is inevitable as fossil fuels are finite.</q><cite>— Jimmy Carter, 1977</cite></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER SECTION -->
+  <footer>
+    <div class="wrap">
+      <p>&copy; 2026 PowerTrade SDG Portfolio Solution | Developed for CIS 1102 / CIS 1104 Course Requirement. The prices and trades shown are examples, not real offers.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
